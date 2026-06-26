@@ -1,131 +1,103 @@
-
-<div align="center">
-
-# Muhammed Mazin
-
-### AI & Data Science Undergraduate • Building Intelligent Products
+<h1>Muhammed Mazin K</h1>
+<p><strong>AI & Data Science Engineer</strong></p>
 
 <p>
-Focused on Machine Learning, LLMs, Retrieval-Augmented Generation (RAG), and Data Analytics.<br>
-Passionate about building practical AI systems that solve real-world problems.
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  | 
+  <a href="mailto:mazinmachu71@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email">
+  </a> 
+  | Kannur, Kerala, India
 </p>
 
-<p>
-<a href="https://www.linkedin.com/in/muhammed-mazin-416984361">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
+<hr>
 
-<a href="mailto:mazinmachu71@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white">
-</a>
+<h2>Technical Profile</h2>
+<p>I am an Artificial Intelligence and Data Science engineer specializing in Generative AI architectures, Deep Learning, and Intelligent Automation. My focus lies in building production-ready AI systems—ranging from Retrieval-Augmented Generation (RAG) pipelines to computer vision and predictive data systems.</p>
+<p>Through engineering leadership roles and rigorous technical certifications, I bridge the gap between complex algorithmic concepts and scalable, functional prototypes.</p>
 
-<a href="https://github.com/mazinofficial71">
-<img src="https://img.shields.io/github/followers/mazinofficial71?label=GitHub&style=flat-square">
-</a>
-</p>
+<hr>
 
-</div>
+<h2>Core Competencies</h2>
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="30%">Domain</th>
+      <th align="left" width="70%">Technologies & Frameworks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Generative AI & NLP</strong></td>
+      <td>LLM Fine-Tuning, RAG, LangChain, Prompt Engineering, Gemini API</td>
+    </tr>
+    <tr>
+      <td><strong>Deep Learning & ML</strong></td>
+      <td>PyTorch, TensorFlow, Neural Networks, Predictive Analytics</td>
+    </tr>
+    <tr>
+      <td><strong>Data Engineering & Tools</strong></td>
+      <td>Python, Pandas, SQLite, pdfplumber</td>
+    </tr>
+    <tr>
+      <td><strong>Deployment & UI</strong></td>
+      <td>Streamlit, Prototype Deployment</td>
+    </tr>
+  </tbody>
+</table>
 
----
+<hr>
 
-## About
+<h2>Featured Projects</h2>
 
-I'm an Artificial Intelligence & Data Science student from Kerala, India.
+<h3>📊 AI Resume Screening System</h3>
+<p><em>An intelligent LLM-driven screening pipeline for automated semantic parsing and applicant matching.</em></p>
+<ul>
+  <li><strong>Architecture:</strong> Developed a structured data pipeline parsing multi-format PDF resumes via <code>pdfplumber</code> and processing them into structured dataframes using <code>Pandas</code>.</li>
+  <li><strong>AI Integration:</strong> Leveraged the <code>Gemini API</code> for semantic matching and contextual analysis against job descriptions.</li>
+  <li><strong>Data Layer & UI:</strong> Built a lightweight, high-performance web interface using <code>Streamlit</code> with a robust <code>SQLite</code> logging backend for audit trails.</li>
+</ul>
 
-I enjoy building AI applications that move beyond experiments into usable products. My interests span Machine Learning, Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and intelligent automation.
+<h3>🚗 PARKLYTICS – Street Parking Intelligent System</h3>
+<p><em>An urban transport optimization platform leveraging machine learning to mitigate traffic congestion.</em></p>
+<ul>
+  <li>Utilized predictive data analytics and machine learning models to analyze urban traffic data.</li>
+  <li>Designed algorithms to optimize street parking availability and real-time space allocation.</li>
+</ul>
 
-Alongside development, I actively contribute to innovation initiatives and enjoy collaborating on impactful technology.
+<hr>
 
----
+<h2>Certifications & Technical Training</h2>
+<ul>
+  <li>
+    <strong>IBM AI Engineering Professional Certificate</strong> (June 2026)
+    <br><em>Advanced specialization in Deep Learning frameworks (PyTorch, TensorFlow), Generative AI implementation, RAG pipelines, and LangChain orchestration.</em>
+  </li>
+  <li>
+    <strong>Prompt Engineering Graduate</strong> | Dubai Future Foundation (2024)
+    <br><em>Global AI initiative focused on advanced context engineering, deterministic output constraint handling, and prompt optimization.</em>
+  </li>
+  <li>
+    <strong>AI/ML Chatbot Development</strong> | NIT Calicut & KSUM (2024)
+    <br><em>Hands-on deployment frameworks for intelligent conversation agents.</em>
+  </li>
+</ul>
 
-## Current Focus
+<hr>
 
-- Building AI-powered applications
-- Developing LLM & RAG systems
-- Learning production-ready AI engineering
-- Exploring AI product development
-- Contributing to open-source projects
+<h2>Leadership & Ecosystem Engagement</h2>
+<ul>
+  <li>
+    <strong>Chief Production Officer</strong> | Innovation and Entrepreneurship Development Cell (IEDC)
+    <br><em>Oversee the technical lifecycle and product engineering process required to translate student concepts into functional hardware/software prototypes.</em>
+  </li>
+  <li>
+    <strong>Media Head</strong> | AI & Data Science Technology Enthusiasts Community
+    <br><em>Strategize and produce technical content covering advanced AI paradigms to accelerate community adoption and technical literacy.</em>
+  </li>
+</ul>
 
----
+<hr>
 
-## Tech Stack
-
-**Languages**
-
-`Python` • `C`
-
-**Artificial Intelligence**
-
-`Machine Learning` • `Deep Learning` • `Generative AI` • `LLMs` • `RAG` • `LangChain`
-
-**Data**
-
-`Pandas` • `NumPy` • `Data Analytics`
-
-**Development**
-
-`Flask` • `Git` • `GitHub` • `VS Code`
-
----
-
-## Featured Project
-
-### Parklytics
-
-A machine learning-powered smart parking analytics platform designed to improve parking utilization and reduce urban traffic congestion through data-driven insights.
-
----
-
-## Experience
-
-**Chief Production Officer**  
-Innovation & Entrepreneurship Development Cell (IEDC)
-
-**Media Head**  
-NSS Unit 191
-
-**Artificial Intelligence Intern**  
-Worked on practical AI implementation, machine learning, and Generative AI applications.
-
----
-
-## Certifications
-
-- IBM AI Engineering Professional Certificate
-- Prompt Engineering Graduate
-- AI Industrial Training
-- AI/ML Workshop – IEDC Summit
-
----
-
-## GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mazinofficial71&show_icons=true&hide_border=true&theme=transparent"/>
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=mazinofficial71&hide_border=true&theme=transparent"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazinofficial71&layout=compact&hide_border=true&theme=transparent"/>
-
-</p>
-
----
-
-## Let's Connect
-
-- LinkedIn — https://www.linkedin.com/in/muhammed-mazin-416984361
-- Email — mazinmachu71@gmail.com
-
----
-
-<div align="center">
-
-*"Building intelligent systems with real-world impact."*
-
-</div>
-```
