@@ -1,71 +1,131 @@
-## Hi there 👋
-
-I'm **Muhammed Mazin**, a B.Tech student in **Artificial Intelligence & Data Science** from Kerala, India 🇮🇳.  
-I’m passionate about **AI, Data Analytics, and building real-world tech solutions**.
-
-<a href="https://www.linkedin.com/in/muhammed-mazin-416984361"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/mazinofficial71"><img src="https://img.shields.io/badge/-GitHub-000000?&style=for-the-badge&logo=github&logoColor=white" /></a>
-
----
-
-<details>
-  <summary>More about me</summary>
-
-- 🎓 B.Tech AI & Data Science Student (2023–Present)  
-- 📍 From: Kerala, India  
-- 💡 Interested in AI, Data Analytics & Innovation  
-- 🚀 Currently exploring Machine Learning & real-world applications  
-- 👨‍💼 Chief Production Officer (CPO) – IEDC  
-- 🎥 Media Head – NSS Unit 191  
-- 🧠 Goal: Build impactful tech products & startups  
-
-</details>
-
----
-
-<h2 align=''> 🚀 Skills & Technologies </h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&color=000000" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&color=000000" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&color=000000" />
-<img src="https://img.shields.io/badge/Data_Analytics-FF6F00?style=for-the-badge&color=000000" />
-<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge&color=000000" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&color=000000" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&color=000000" />
+# Muhammed Mazin
+
+### AI & Data Science Undergraduate • Building Intelligent Products
+
+<p>
+Focused on Machine Learning, LLMs, Retrieval-Augmented Generation (RAG), and Data Analytics.<br>
+Passionate about building practical AI systems that solve real-world problems.
+</p>
+
+<p>
+<a href="https://www.linkedin.com/in/muhammed-mazin-416984361">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:mazinmachu71@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white">
+</a>
+
+<a href="https://github.com/mazinofficial71">
+<img src="https://img.shields.io/github/followers/mazinofficial71?label=GitHub&style=flat-square">
+</a>
+</p>
 
 </div>
 
 ---
 
-<h2 align=''> 📜 Achievements & Certifications </h2>
+## About
+
+I'm an Artificial Intelligence & Data Science student from Kerala, India.
+
+I enjoy building AI applications that move beyond experiments into usable products. My interests span Machine Learning, Generative AI, Large Language Models, Retrieval-Augmented Generation (RAG), and intelligent automation.
+
+Alongside development, I actively contribute to innovation initiatives and enjoy collaborating on impactful technology.
+
+---
+
+## Current Focus
+
+- Building AI-powered applications
+- Developing LLM & RAG systems
+- Learning production-ready AI engineering
+- Exploring AI product development
+- Contributing to open-source projects
+
+---
+
+## Tech Stack
+
+**Languages**
+
+`Python` • `C`
+
+**Artificial Intelligence**
+
+`Machine Learning` • `Deep Learning` • `Generative AI` • `LLMs` • `RAG` • `LangChain`
+
+**Data**
+
+`Pandas` • `NumPy` • `Data Analytics`
+
+**Development**
+
+`Flask` • `Git` • `GitHub` • `VS Code`
+
+---
+
+## Featured Project
+
+### Parklytics
+
+A machine learning-powered smart parking analytics platform designed to improve parking utilization and reduce urban traffic congestion through data-driven insights.
+
+---
+
+## Experience
+
+**Chief Production Officer**  
+Innovation & Entrepreneurship Development Cell (IEDC)
+
+**Media Head**  
+NSS Unit 191
+
+**Artificial Intelligence Intern**  
+Worked on practical AI implementation, machine learning, and Generative AI applications.
+
+---
+
+## Certifications
+
+- IBM AI Engineering Professional Certificate
+- Prompt Engineering Graduate
+- AI Industrial Training
+- AI/ML Workshop – IEDC Summit
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mazinofficial71&show_icons=true&hide_border=true&theme=transparent"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=mazinofficial71&hide_border=true&theme=transparent"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mazinofficial71&layout=compact&hide_border=true&theme=transparent"/>
+
+</p>
+
+---
+
+## Let's Connect
+
+- LinkedIn — https://www.linkedin.com/in/muhammed-mazin-416984361
+- Email — mazinmachu71@gmail.com
+
+---
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/YIP-District_Winner-green?style=for-the-badge&color=000000" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-One_Million_Prompters-blue?style=for-the-badge&color=000000" />
-<img src="https://img.shields.io/badge/AI_Training-Industrial_Training-orange?style=for-the-badge&color=000000" />
-<img src="https://img.shields.io/badge/AI/ML_Workshop-IEDC_Summit_2024-red?style=for-the-badge&color=000000" />
+*"Building intelligent systems with real-world impact."*
 
 </div>
-
----
-
-<h2 align=''> 💻 Projects </h2>
-
-| **Project** | **Description** |
-|------------|----------------|
-| **Parklytics – Smart Parking Analytics System** | Data-driven system to optimize parking usage and reduce search time by ~44% |
-
----
-
-<h2 align=''> 📈 What I'm Working On </h2>
-
-- Improving Machine Learning skills  
-- Building real-world AI projects  
-- Exploring startup ideas & innovation  
-- Strengthening data analytics concepts  
-
----
+```
