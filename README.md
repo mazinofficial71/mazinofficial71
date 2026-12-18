@@ -1,139 +1,62 @@
-<h1>Muhammed Mazin K</h1>
-<p><strong>AI & Data Science Engineer | Final Year B.Tech | MES College of Engineering, Kerala</strong></p>
+# Muhammed Mazin K
 
-<p>
-  <a href="https://www.linkedin.com/in/muhammed-mazin-416984361" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  | 
-  <a href="mailto:mazinmachu71@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  | Kannur, Kerala, India
-</p>
+**AI & Data Science Student | Final Year B.Tech | MES College of Engineering, Kerala**
 
-<hr>
+Kannur, Kerala, India · [LinkedIn](https://www.linkedin.com/in/muhammed-mazin-416984361) · mazinmachu71@gmail.com
 
-<h2>Technical Profile</h2>
-<p>I am an Artificial Intelligence and Data Science engineer specializing in Generative AI architectures, Deep Learning, and Intelligent Automation. My focus lies in building production-ready AI systems — from Retrieval-Augmented Generation (RAG) pipelines to full-stack intelligent transport solutions.</p>
-<p>Through engineering leadership roles and rigorous technical certifications, I bridge the gap between complex algorithmic concepts and scalable, functional prototypes.</p>
+Final-year B.Tech student in Artificial Intelligence and Data Science (graduating 2027), currently an
+AI & Software Development intern at Kyeal, building and validating clinical nutrition datasets for a
+personalised AI system. I build applied LLM systems — RAG pipelines, LLM evaluation, and data curation —
+and prototype full-stack apps with Flask and Flutter.
 
-<hr>
+## Currently
 
-<h2>Core Competencies</h2>
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="30%">Domain</th>
-      <th align="left" width="70%">Technologies & Frameworks</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Generative AI & NLP</strong></td>
-      <td>LLM Fine-Tuning, RAG, LangChain, Prompt Engineering, Gemini API, IBM Watsonx.ai</td>
-    </tr>
-    <tr>
-      <td><strong>Deep Learning & ML</strong></td>
-      <td>PyTorch, TensorFlow, Neural Networks, Predictive Analytics, IQR Filtering</td>
-    </tr>
-    <tr>
-      <td><strong>Data Engineering</strong></td>
-      <td>Python, Pandas, NumPy, SQLite, pdfplumber, ChromaDB</td>
-    </tr>
-    <tr>
-      <td><strong>Backend & APIs</strong></td>
-      <td>Flask, REST APIs, Gradio, Streamlit</td>
-    </tr>
-    <tr>
-      <td><strong>Mobile & Frontend</strong></td>
-      <td>Flutter (Dart), OpenStreetMap, OSRM Routing, Nominatim</td>
-    </tr>
-  </tbody>
-</table>
+**AI & Software Development Intern — Kyeal (Abizen Nutrition), Kannur** *(Sep 2026 – Present, six-month internship)*
+- Expanded an oncology recipe dataset from 431 to 1,000 draft recipes, balanced across cancer site,
+  treatment phase, dish type and IDDSI texture level, with all automated validation checks passing
+  ahead of clinician review
+- Audited all 1,000 recipes — removed duplicates, corrected suitability ratings, method steps and
+  source labels — and extended the workbook template to hold the full dataset
+- Curating a maternity recipe dataset (500 recipes so far) using verified IFCT 2017 and USDA nutrient values
+- Researching response-quality evaluation, hallucination reduction and human-in-the-loop review for a
+  DNA-report-driven personalised nutrition AI system
 
-<hr>
+## Featured Projects
 
-<h2>Featured Projects</h2>
+### [AI Resume Screening System](https://github.com/mazinofficial71/ai-screening-workspace)
+*Python, Gemini API, Streamlit, SQLite*
+- HR uploads a batch of resumes with a job title and description; the system extracts resume text and
+  ranks candidates by how their tools, experience and knowledge match the role
+- Tested end-to-end with a sample set of about 10 resumes through a Streamlit interface
 
-<h3>🅿️ PARKLYTICS — Street Parking Intelligent System</h3>
-<p><em>A full-stack intelligent urban transport solution using ML, Flask, and Flutter.</em></p>
-<ul>
-  <li><strong>Backend:</strong> Built a Flask REST API serving real-time occupancy predictions across 5 road segments using IQR statistical filtering and a 70/30 confidence scoring model blending historical and live crowdsourced data.</li>
-  <li><strong>Mobile App:</strong> Developed a Flutter app with live color-coded parking heatmap, turn-by-turn navigation via OSRM API, and a demo drive mode.</li>
-  <li><strong>Results:</strong> Achieved 37.8% average reduction in parking search time, with 45.2% efficiency gain during evening peak hours.</li>
-</ul>
-<p>
-  <a href="https://github.com/mazinofficial71/parklytics-street-parking">
-    <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+### [Watsonx Document QA Bot (IBM Capstone)](https://github.com/mazinofficial71/watsonx-document-qa-bot)
+*LangChain, IBM watsonx.ai (Granite), ChromaDB, Gradio*
+- Retrieval-augmented generation (RAG) app that answers questions about uploaded PDFs
+- Built as the capstone for the IBM AI Engineering Professional Certificate
 
-<h3>🤖 Watsonx.ai Document QA Bot</h3>
-<p><em>A document-aware Question Answering bot built with LangChain and IBM Watsonx.ai.</em></p>
-<ul>
-  <li><strong>Architecture:</strong> Constructed an end-to-end RAG pipeline — PDF loading, text chunking, Granite embeddings, ChromaDB vector search, and LLM response generation.</li>
-  <li><strong>Achievement:</strong> Completed the full capstone build in under 24 hours as part of the IBM AI Engineering Professional Certificate (3-month program).</li>
-  <li><strong>UI:</strong> Deployed via Gradio — upload any PDF and ask questions in natural language.</li>
-</ul>
-<p>
-  <a href="https://github.com/mazinofficial71/watsonx-document-qa-bot">
-    <img src="https://img.shields.io/badge/View%20Repo-181717?style=flat&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+### [Parklytics — Street Parking Intelligence (Academic Team Mini Project)](https://github.com/mazinofficial71/parklytics-street-parking)
+*Flask, Flutter*
+- Prototype that estimates the probability of finding free street parking by area, where Kerala has no
+  marked parking slots, using simulated GPS and historical data
+- Flask backend and Flutter app with a colour-coded parking map; the whole team worked across the stack
 
-<h3>📊 AI Resume Screening System</h3>
-<p><em>An intelligent LLM-driven screening pipeline for automated semantic parsing and applicant matching.</em></p>
-<ul>
-  <li><strong>Architecture:</strong> Developed a structured data pipeline parsing multi-format PDF resumes via <code>pdfplumber</code> and processing them into structured dataframes using <code>Pandas</code>.</li>
-  <li><strong>AI Integration:</strong> Leveraged the <code>Gemini API</code> for semantic matching and contextual analysis against job descriptions.</li>
-  <li><strong>Data Layer & UI:</strong> Built a lightweight web interface using <code>Streamlit</code> with a robust <code>SQLite</code> logging backend for audit trails.</li>
-</ul>
+## Skills
 
-<hr>
+| Domain | Technologies |
+| --- | --- |
+| Languages | Python, SQL, C, C++, Java |
+| Applied AI & LLMs | RAG, LangChain, Gemini API, IBM watsonx.ai (Granite), LLM evaluation, prompt engineering |
+| ML & Data | PyTorch, TensorFlow, Pandas, NumPy, transfer learning, data curation and validation |
+| Development | Flask, Flutter, Streamlit, Gradio, SQLite |
 
-<h2>Certifications & Technical Training</h2>
-<ul>
-  <li>
-    <strong>IBM AI Engineering Professional Certificate</strong> | IBM via Coursera (June 2026)
-    <br><em>Advanced specialization in Deep Learning frameworks (PyTorch, TensorFlow), Generative AI, RAG pipelines, LangChain orchestration, and IBM Watsonx.ai.</em>
-  </li>
-  <li>
-    <strong>Prompt Engineering Graduate</strong> | Dubai Future Foundation — One Million Prompters (2024)
-    <br><em>Global AI initiative focused on advanced context engineering and prompt optimization for production AI systems.</em>
-  </li>
-  <li>
-    <strong>AI/ML Chatbot Development Workshop</strong> | IEDC Summit — NIT Calicut & KSUM (2024)
-    <br><em>Hands-on deployment frameworks for intelligent conversational agents.</em>
-  </li>
-</ul>
+## Certifications
 
-<hr>
+- IBM AI Engineering Professional Certificate — IBM via Coursera (Jun 2026)
+- Prompt Engineering Graduate — One Million Prompters, Dubai Future Foundation (2024)
+- AI/ML Chatbot Development Workshop — IEDC Summit, NIT Calicut & KSUM (2024)
 
-<h2>Leadership & Ecosystem Engagement</h2>
-<ul>
-  <li>
-    <strong>Chief Production Officer</strong> | Innovation and Entrepreneurship Development Cell (IEDC) — 2025–Present
-    <br><em>Oversee the technical lifecycle and product engineering process to translate student concepts into functional hardware/software prototypes.</em>
-  </li>
-  <li>
-    <strong>Media Head</strong> | NSS Unit 191 — 2025–Present
-    <br><em>Led digital media and public outreach campaigns to drive community engagement and social impact.</em>
-  </li>
-  <li>
-    <strong>Media Head</strong> | AI & Data Science Technology Enthusiasts Community — 2025–Present
-    <br><em>Produce technical content covering advanced AI paradigms to accelerate community adoption and technical literacy.</em>
-  </li>
-</ul>
+## Achievements & Leadership
 
-<hr>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/IBM%20Watsonx-054ADA?style=flat&logo=ibm&logoColor=white" alt="IBM Watsonx">
-</p>
+- District Level Winner, Young Innovators Programme — RailPeak, a train-crowding estimation concept (Rs. 25,000 grant)
+- Chief Production Officer, IEDC
+- Media Head, NSS Unit 191 and AI & DS Tech Enthusiasts Community
